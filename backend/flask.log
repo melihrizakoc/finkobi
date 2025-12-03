@@ -1,0 +1,78 @@
+2025-12-03 13:18:27,587 INFO sqlalchemy.engine.Engine SELECT DATABASE()
+2025-12-03 13:18:27,587 INFO sqlalchemy.engine.Engine [raw sql] {}
+2025-12-03 13:18:27,587 INFO sqlalchemy.engine.Engine SELECT @@sql_mode
+2025-12-03 13:18:27,587 INFO sqlalchemy.engine.Engine [raw sql] {}
+2025-12-03 13:18:27,588 INFO sqlalchemy.engine.Engine SELECT @@lower_case_table_names
+2025-12-03 13:18:27,588 INFO sqlalchemy.engine.Engine [raw sql] {}
+2025-12-03 13:18:27,588 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-12-03 13:18:27,588 INFO sqlalchemy.engine.Engine DESCRIBE `finkobi`.`sirket`
+2025-12-03 13:18:27,588 INFO sqlalchemy.engine.Engine [raw sql] {}
+2025-12-03 13:18:27,590 INFO sqlalchemy.engine.Engine DESCRIBE `finkobi`.`banka_kasa`
+2025-12-03 13:18:27,590 INFO sqlalchemy.engine.Engine [raw sql] {}
+2025-12-03 13:18:27,592 INFO sqlalchemy.engine.Engine DESCRIBE `finkobi`.`cari_hesap`
+2025-12-03 13:18:27,592 INFO sqlalchemy.engine.Engine [raw sql] {}
+2025-12-03 13:18:27,593 INFO sqlalchemy.engine.Engine DESCRIBE `finkobi`.`kullanici`
+2025-12-03 13:18:27,593 INFO sqlalchemy.engine.Engine [raw sql] {}
+2025-12-03 13:18:27,594 INFO sqlalchemy.engine.Engine DESCRIBE `finkobi`.`urun_hizmet`
+2025-12-03 13:18:27,594 INFO sqlalchemy.engine.Engine [raw sql] {}
+2025-12-03 13:18:27,595 INFO sqlalchemy.engine.Engine DESCRIBE `finkobi`.`fatura`
+2025-12-03 13:18:27,595 INFO sqlalchemy.engine.Engine [raw sql] {}
+2025-12-03 13:18:27,596 INFO sqlalchemy.engine.Engine DESCRIBE `finkobi`.`fatura_kalem`
+2025-12-03 13:18:27,596 INFO sqlalchemy.engine.Engine [raw sql] {}
+2025-12-03 13:18:27,597 INFO sqlalchemy.engine.Engine DESCRIBE `finkobi`.`tahsilat_odeme`
+2025-12-03 13:18:27,597 INFO sqlalchemy.engine.Engine [raw sql] {}
+2025-12-03 13:18:27,598 INFO sqlalchemy.engine.Engine DESCRIBE `finkobi`.`odeme_fatura`
+2025-12-03 13:18:27,598 INFO sqlalchemy.engine.Engine [raw sql] {}
+2025-12-03 13:18:27,599 INFO sqlalchemy.engine.Engine COMMIT
+ * Serving Flask app 'app'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+2025-12-03 13:18:28,042 INFO sqlalchemy.engine.Engine SELECT DATABASE()
+2025-12-03 13:18:28,042 INFO sqlalchemy.engine.Engine [raw sql] {}
+2025-12-03 13:18:28,043 INFO sqlalchemy.engine.Engine SELECT @@sql_mode
+2025-12-03 13:18:28,043 INFO sqlalchemy.engine.Engine [raw sql] {}
+2025-12-03 13:18:28,043 INFO sqlalchemy.engine.Engine SELECT @@lower_case_table_names
+2025-12-03 13:18:28,044 INFO sqlalchemy.engine.Engine [raw sql] {}
+2025-12-03 13:18:28,044 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-12-03 13:18:28,044 INFO sqlalchemy.engine.Engine DESCRIBE `finkobi`.`sirket`
+2025-12-03 13:18:28,044 INFO sqlalchemy.engine.Engine [raw sql] {}
+2025-12-03 13:18:28,047 INFO sqlalchemy.engine.Engine DESCRIBE `finkobi`.`banka_kasa`
+2025-12-03 13:18:28,047 INFO sqlalchemy.engine.Engine [raw sql] {}
+2025-12-03 13:18:28,048 INFO sqlalchemy.engine.Engine DESCRIBE `finkobi`.`cari_hesap`
+2025-12-03 13:18:28,048 INFO sqlalchemy.engine.Engine [raw sql] {}
+2025-12-03 13:18:28,049 INFO sqlalchemy.engine.Engine DESCRIBE `finkobi`.`kullanici`
+2025-12-03 13:18:28,049 INFO sqlalchemy.engine.Engine [raw sql] {}
+2025-12-03 13:18:28,050 INFO sqlalchemy.engine.Engine DESCRIBE `finkobi`.`urun_hizmet`
+2025-12-03 13:18:28,050 INFO sqlalchemy.engine.Engine [raw sql] {}
+2025-12-03 13:18:28,051 INFO sqlalchemy.engine.Engine DESCRIBE `finkobi`.`fatura`
+2025-12-03 13:18:28,051 INFO sqlalchemy.engine.Engine [raw sql] {}
+2025-12-03 13:18:28,052 INFO sqlalchemy.engine.Engine DESCRIBE `finkobi`.`fatura_kalem`
+2025-12-03 13:18:28,053 INFO sqlalchemy.engine.Engine [raw sql] {}
+2025-12-03 13:18:28,054 INFO sqlalchemy.engine.Engine DESCRIBE `finkobi`.`tahsilat_odeme`
+2025-12-03 13:18:28,054 INFO sqlalchemy.engine.Engine [raw sql] {}
+2025-12-03 13:18:28,055 INFO sqlalchemy.engine.Engine DESCRIBE `finkobi`.`odeme_fatura`
+2025-12-03 13:18:28,055 INFO sqlalchemy.engine.Engine [raw sql] {}
+2025-12-03 13:18:28,056 INFO sqlalchemy.engine.Engine COMMIT
+ * Debugger is active!
+ * Debugger PIN: 783-528-819
+Traceback (most recent call last):
+  File "/Users/melihriza/Desktop/2026 GÜZ/BIL 372/project/finkobi/backend/app.py", line 244, in <module>
+    app.run(debug=True, port=5000)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/flask/app.py", line 662, in run
+    run_simple(t.cast(str, host), port, self, **options)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/werkzeug/serving.py", line 1115, in run_simple
+    run_with_reloader(
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/werkzeug/_reloader.py", line 453, in run_with_reloader
+    ensure_echo_on()
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/werkzeug/_reloader.py", line 433, in ensure_echo_on
+    termios.tcsetattr(sys.stdin, termios.TCSANOW, attributes)
+termios.error: (4, 'Interrupted system call')
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00000001f6a66080 (most recent call first):
+  <no Python frame>

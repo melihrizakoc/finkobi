@@ -1,0 +1,60 @@
+#################################
+# Python
+#################################
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Paketler / Dağıtım
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Sanal ortamlar
+venv/
+.venv/
+env/
+.env/
+ENV/
+.env.bak
+
+#################################
+# Node / Frontend
+#################################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+#################################
+# Ortam / Gizli Bilgiler
+#################################
+.env
+*.env
+*.secret
+*.key
+
+#################################
+# Veritabanı / Geçici Veriler
+#################################
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+dump.sql
+
+#################################
+# IDE / Editor
+#################################
+.vscode/
+.idea/
+*.swp
+*.swo
+
+#################################
+# OS Dosyaları
+#################################
+.DS_Store
+Thumbs.db
